@@ -47,6 +47,8 @@ The Vietnamese storefront displays prices in VND and the English storefront disp
 
 Choose a small task with a reproducible check, such as fixing a failing unit test. Keep the starting commit, model and reasoning level constant. For each attempt, record elapsed wall-clock time, credit used and whether the check passed. Include failed attempts and retries in the total. Divide total spend by the number of tasks that passed. For a time-limited plan, record how many tasks passed before the access window or quota ran out. If no tasks passed, report the spend and zero completions.
 
+[Compare five-hour access and prepaid credit on the same task](https://kizetech.me/en/blog/codex-5-hour-vs-api-credit) with the KizeTech guide.
+
 ### Does a ShopAIPro plan reset a ChatGPT limit?
 
 ShopAIPro plans use a separate API key configured in Codex CLI. Your ChatGPT subscription and its usage allowance are managed in your ChatGPT account. Choose the ShopAIPro access window or prepaid credit based on how you plan to use that separate API key.
