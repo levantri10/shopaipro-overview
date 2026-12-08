@@ -24,3 +24,11 @@ Ngày 06/12/2026, ShopAIPro chạy thử 90 request prompt ngắn với 18 ID mo
 
 
 Tài liệu do đội vận hành ShopAIPro công bố.
+
+## English summary
+
+Test API latency and end-to-end coding time separately. For a short streaming request, record time to first content and time to completion. For a repo task, also record whether the agent ran the right tests and how long the tests took to finish. Repeat with the same model, reasoning level, input and output limit before comparing configurations.
+
+A ShopAIPro smoke test on December 6, 2026 passed 90 of 90 short requests across 18 model IDs and five reasoning levels. Median completion time was 2.52 seconds and P90 was 4.82 seconds. These numbers pool different configurations and measure the complete response. They do not measure time to first content or predict how long a repository task takes.
+
+[English Codex CLI setup](https://shopaipro.tech/en/docs/codex-cli) · [Codex 5-hour trial package](https://shopaipro.tech/product/146?utm_source=github&utm_medium=referral&utm_campaign=codex_cli_benchmark_en)
