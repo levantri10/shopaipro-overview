@@ -9,6 +9,15 @@ Nếu mục tiêu là sửa một lỗi trong repo, hãy đo từ lúc giao vi�
 3. Chạy lặp lại với cùng điều kiện. Ghi lại cả request lỗi và số mẫu. Báo trung vị cho thời gian điển hình và P90 khi muốn nhìn nhóm phản hồi chậm.
 4. Khi chia sẻ kết quả, xóa API key, header xác thực và dữ liệu repo riêng tư.
 
+## Mẫu ghi kết quả
+
+| Cấu hình | Lượt | Tới nội dung đầu tiên (ms) | Tới hết phản hồi (ms) | Tới khi test chạy xong (s) | Kết quả |
+| --- | ---: | ---: | ---: | ---: | --- |
+| A | 1 | | | | |
+| B | 1 | | | | |
+
+Điền từng lượt vào bảng. Với lỗi hoặc timeout, ghi trạng thái ở cột Kết quả và báo riêng tỷ lệ lỗi cùng số mẫu. Khi so hai cấu hình, báo số mẫu và trung vị của từng cấu hình. Nếu chỉ có vài lượt, xem cả các số đo thô trước khi kết luận về đuôi chậm.
+
 ## Một mẫu từ ShopAIPro
 
 Ngày 06/12/2026, ShopAIPro chạy thử 90 request prompt ngắn với 18 ID model và 5 mức effort. Kết quả là 90/90 request đạt, trung vị hoàn tất 2,52 giây và P90 4,82 giây. Các số liệu đo đến hết phản hồi và gộp nhiều cấu hình. Khi so sánh hai cấu hình, đo lặp riêng từng cấu hình với cùng prompt.
