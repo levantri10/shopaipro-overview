@@ -43,4 +43,10 @@ A ShopAIPro smoke test on December 6, 2026 passed 90 of 90 short requests across
 
 The Vietnamese storefront displays prices in VND and the English storefront displays USD equivalents. The five-hour package is a paid plan. If you select PayPal, verify the final USD charge at checkout.
 
+### Choose a plan by how you work
+
+- **One coding session:** Codex Limit gives a five-hour access window, subject to the plan quota and live inventory. The English product page displayed **US$0.13** on December 8, 2026.
+- **Usage spread across sessions:** the package with **10 USD of API credit** displayed a purchase price of **US$1.26** on the same date. Check model rates and package conditions before buying.
+- Compare the amount you pay separately from the workload you can run. The latency test above did not measure either plan's usable token budget.
+
 [English Codex CLI setup](https://shopaipro.tech/en/docs/codex-cli) · [Codex Limit 5-hour paid package](https://shopaipro.tech/en/product/146?utm_source=github&utm_medium=referral&utm_campaign=codex_cli_benchmark_en) · [Codex API 10 USD credit package](https://shopaipro.tech/en/product/155?utm_source=github&utm_medium=referral&utm_campaign=codex_cli_benchmark_en)
