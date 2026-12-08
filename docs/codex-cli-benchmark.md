@@ -43,6 +43,10 @@ A ShopAIPro smoke test on December 6, 2026 passed 90 of 90 short requests across
 
 The Vietnamese storefront displays prices in VND and the English storefront displays USD equivalents. The five-hour package is a paid plan. If you select PayPal, verify the final USD charge at checkout.
 
+### Measure cost per completed task
+
+Choose a small task with a reproducible check, such as fixing a failing unit test. Keep the starting commit, model and reasoning level constant. For each attempt, record elapsed wall-clock time, credit used and whether the check passed. Include failed attempts and retries in the total. Divide total spend by the number of tasks that passed. For a time-limited plan, record how many tasks passed before the access window or quota ran out. If no tasks passed, report the spend and zero completions.
+
 ### Choose a plan by how you work
 
 - **One coding session:** Codex Limit gives a five-hour access window, subject to the plan quota and live inventory. The English product page displayed **US$0.13** on December 8, 2026.
