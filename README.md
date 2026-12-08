@@ -33,7 +33,7 @@ Hệ thống được tổ chức thành **giao diện web**, **các dịch vụ
 
 > **Phạm vi README:** giới thiệu sản phẩm và kiến trúc tổng quát. Repository chỉ chứa tài liệu công khai và logo thương hiệu; không kèm source code hoặc cấu hình vận hành.
 
-[Checklist đo tốc độ Codex CLI](docs/codex-cli-benchmark.md) — cách đo thời gian phản hồi và kiểm thử tác vụ sửa lỗi. [Xem gói Codex Limit 5 giờ](https://shopaipro.tech/product/146?utm_source=github&utm_medium=referral&utm_campaign=overview_readme).
+[Checklist đo tốc độ Codex CLI](docs/codex-cli-benchmark.md) — cách đo thời gian phản hồi và kiểm thử tác vụ sửa lỗi. [Xem gói Codex Limit 5 giờ](https://shopaipro.tech/product/146?utm_source=github&utm_medium=referral&utm_campaign=overview_readme) hoặc [gói Codex API 10 USD credit](https://shopaipro.tech/product/155?utm_source=github&utm_medium=referral&utm_campaign=overview_readme).
 
 ## Tính năng
 
