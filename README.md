@@ -33,6 +33,8 @@ Hệ thống được tổ chức thành **giao diện web**, **các dịch vụ
 
 > **Phạm vi README:** giới thiệu sản phẩm và kiến trúc tổng quát. Repository chỉ chứa tài liệu công khai và logo thương hiệu; không kèm source code hoặc cấu hình vận hành.
 
+[Checklist đo tốc độ Codex CLI](docs/codex-cli-benchmark.md) — cách đo thời gian phản hồi và kiểm thử tác vụ sửa lỗi.
+
 ## Tính năng
 
 Các nhóm chức năng có mã nguồn trong dự án; khả năng sử dụng thực tế phụ thuộc cấu hình, feature flag, quyền tài khoản và dịch vụ tích hợp.
