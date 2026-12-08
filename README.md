@@ -19,7 +19,7 @@ Storefront · API Gateway · Quản lý API key, credit & usage
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-[**Website ↗**](https://shopaipro.tech) · [Giới thiệu](#giới-thiệu) · [Tính năng](#tính-năng) · [Kiến trúc](#kiến-trúc) · [Chạy local](#chạy-local) · [API](#api-và-xác-thực) · [Triển khai](#triển-khai-và-vận-hành) · [Tài liệu](#tài-liệu)
+[**Website ↗**](https://shopaipro.tech) · [Benchmark và giá Codex](docs/codex-cli-benchmark.md) · [Giới thiệu](#giới-thiệu) · [Tính năng](#tính-năng) · [Kiến trúc](#kiến-trúc) · [Chạy local](#chạy-local) · [API](#api-và-xác-thực) · [Triển khai](#triển-khai-và-vận-hành) · [Tài liệu](#tài-liệu)
 
 </div>
 
