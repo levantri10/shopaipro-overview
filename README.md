@@ -23,7 +23,7 @@ Storefront · API Gateway · Quản lý API key, credit & usage
 
 [Codex Limit 5 giờ](https://shopaipro.tech/product/146?utm_source=github&utm_medium=referral&utm_campaign=overview_header) · [Codex API credit](https://shopaipro.tech/product/155?utm_source=github&utm_medium=referral&utm_campaign=overview_header) · [English benchmark: speed and cost](docs/codex-cli-benchmark.md#english-summary) · [English Codex plans](https://shopaipro.tech/en/codex-ai?utm_source=github&utm_medium=referral&utm_campaign=overview_header_en)
 
-International checkout supports PayPal in USD.
+[Model pricing per million tokens](https://shopaipro.tech/en/pricing?utm_source=github&utm_medium=referral&utm_campaign=overview_header_en). International checkout supports PayPal in USD.
 
 </div>
 
