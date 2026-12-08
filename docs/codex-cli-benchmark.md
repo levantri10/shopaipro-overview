@@ -49,7 +49,7 @@ A ShopAIPro smoke test on December 6, 2026 passed 90 of 90 short requests across
 | xhigh | 18/18 | 2.61 s | 5.17 s |
 | max | 18/18 | 2.47 s | 5.95 s |
 
-P90 uses the nearest-rank method. Each row combines one short request per model ID. Compare repeated runs on the same model before drawing conclusions about reasoning settings.
+[Download the 90 timing samples](codex-smoke-timings-2026-12-06.csv). P90 uses the nearest-rank method. Each row combines one short request per model ID. Compare repeated runs on the same model before drawing conclusions about reasoning settings.
 
 The Vietnamese storefront displays prices in VND and the English storefront displays USD equivalents. The five-hour package is a paid plan. If you select PayPal, verify the final USD charge at checkout.
 
