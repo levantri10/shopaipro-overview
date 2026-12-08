@@ -14,6 +14,6 @@ Nếu mục tiêu là sửa một lỗi trong repo, hãy đo từ lúc giao vi�
 Ngày 06/12/2026, ShopAIPro chạy thử 90 request prompt ngắn với 18 ID model và 5 mức effort. Kết quả là 90/90 request đạt, trung vị hoàn tất 2,52 giây và P90 4,82 giây. Các số liệu đo đến hết phản hồi và gộp nhiều cấu hình. Khi so sánh hai cấu hình, đo lặp riêng từng cấu hình với cùng prompt.
 
 - [Cấu hình Codex CLI với API key và chạy prompt thử](https://shopaipro.tech/docs/codex-cli?utm_source=github&utm_medium=referral&utm_campaign=codex_cli_benchmark)
-- [Xem bảng giá và sản phẩm API của ShopAIPro](https://shopaipro.tech/pricing?utm_source=github&utm_medium=referral&utm_campaign=codex_cli_benchmark)
+- [Xem gói Codex Limit 5 giờ, giá niêm yết và tồn kho](https://shopaipro.tech/product/146?utm_source=github&utm_medium=referral&utm_campaign=codex_cli_benchmark)
 
 Tài liệu do đội vận hành ShopAIPro công bố.
