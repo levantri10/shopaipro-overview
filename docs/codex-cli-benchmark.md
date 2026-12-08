@@ -29,6 +29,7 @@ Ngày 06/12/2026, ShopAIPro chạy thử 90 request prompt ngắn với 18 ID mo
 
 - Nếu muốn thử Codex trên một tác vụ nhỏ trong một phiên, xem thời hạn, model hỗ trợ và tồn kho của gói Limit 5 giờ trước khi mua.
 - Nếu cần dùng qua nhiều phiên, xem gói credit và kiểm tra cách tính phí theo model. Khi ước tính chi phí, cộng token đầu vào, đầu ra và cache theo bảng giá, rồi đối chiếu với giá mua credit của gói.
+- Giá niêm yết ngày 08/12/2026 là 3.500 ₫ cho một gói Limit 5 giờ và 32.930 ₫ cho gói Codex API 10 USD credit. Chín gói Limit có giá 31.500 ₫, mười gói là 35.000 ₫. Phép tính so sánh số tiền trả trước. Để so lượng công việc có thể làm, hãy đo mức dùng trên cùng tác vụ và kiểm tra hạn mức của từng gói. [Xem giá và tồn kho Limit](https://shopaipro.tech/product/146?utm_source=github&utm_medium=referral&utm_campaign=codex_cli_benchmark_pricing) · [Xem gói 10 USD credit](https://shopaipro.tech/product/155?utm_source=github&utm_medium=referral&utm_campaign=codex_cli_benchmark_pricing)
 - Với cả hai loại, chạy thử trên một tác vụ đại diện và ghi lại thời gian hoàn tất, số lần thử lại và mức sử dụng nếu có. Những con số này hữu ích hơn thời gian của một prompt ngắn khi chọn gói cho công việc hằng ngày.
 
 
