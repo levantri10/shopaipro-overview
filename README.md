@@ -21,6 +21,8 @@ Storefront · API Gateway · Quản lý API key, credit & usage
 
 [**Website ↗**](https://shopaipro.tech) · [Benchmark và giá Codex](docs/codex-cli-benchmark.md) · [Giới thiệu](#giới-thiệu) · [Tính năng](#tính-năng) · [Kiến trúc](#kiến-trúc) · [Chạy local](#chạy-local) · [API](#api-và-xác-thực) · [Triển khai](#triển-khai-và-vận-hành) · [Tài liệu](#tài-liệu)
 
+[Codex Limit 5 giờ](https://shopaipro.tech/product/146?utm_source=github&utm_medium=referral&utm_campaign=overview_header) · [Codex API credit](https://shopaipro.tech/product/155?utm_source=github&utm_medium=referral&utm_campaign=overview_header) · [English Codex plans](https://shopaipro.tech/en/codex-ai?utm_source=github&utm_medium=referral&utm_campaign=overview_header_en)
+
 </div>
 
 ---
