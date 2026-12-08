@@ -41,6 +41,16 @@ Test API latency and end-to-end coding time separately. For a short streaming re
 
 A ShopAIPro smoke test on December 6, 2026 passed 90 of 90 short requests across 18 model IDs and five reasoning levels. Median completion time was 2.52 seconds and P90 was 4.82 seconds. These numbers pool different configurations and measure the complete response. They do not measure time to first content or predict how long a repository task takes.
 
+| Reasoning setting | Passed | Median completion | P90 completion |
+| --- | ---: | ---: | ---: |
+| low | 18/18 | 2.53 s | 4.46 s |
+| medium | 18/18 | 3.28 s | 5.49 s |
+| high | 18/18 | 2.20 s | 3.01 s |
+| xhigh | 18/18 | 2.61 s | 5.17 s |
+| max | 18/18 | 2.47 s | 5.95 s |
+
+P90 uses the nearest-rank method. Each row combines one short request per model ID. Compare repeated runs on the same model before drawing conclusions about reasoning settings.
+
 The Vietnamese storefront displays prices in VND and the English storefront displays USD equivalents. The five-hour package is a paid plan. If you select PayPal, verify the final USD charge at checkout.
 
 ### Measure cost per completed task
