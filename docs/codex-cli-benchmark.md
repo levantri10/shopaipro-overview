@@ -16,4 +16,11 @@ Ngày 06/12/2026, ShopAIPro chạy thử 90 request prompt ngắn với 18 ID mo
 - [Cấu hình Codex CLI với API key và chạy prompt thử](https://shopaipro.tech/docs/codex-cli?utm_source=github&utm_medium=referral&utm_campaign=codex_cli_benchmark)
 - [Xem gói Codex Limit 5 giờ, giá niêm yết và tồn kho](https://shopaipro.tech/product/146?utm_source=github&utm_medium=referral&utm_campaign=codex_cli_benchmark)
 
+## Chọn gói theo cách dùng
+
+- Nếu muốn thử Codex trên một tác vụ nhỏ trong một phiên, xem thời hạn, model hỗ trợ và tồn kho của gói Limit 5 giờ trước khi mua.
+- Nếu cần dùng qua nhiều phiên, xem gói credit và kiểm tra cách tính phí theo model. Khi ước tính chi phí, cộng token đầu vào, đầu ra và cache theo bảng giá, rồi đối chiếu với giá mua credit của gói.
+- Với cả hai loại, chạy thử trên một tác vụ đại diện và ghi lại thời gian hoàn tất, số lần thử lại và mức sử dụng nếu có. Những con số này hữu ích hơn thời gian của một prompt ngắn khi chọn gói cho công việc hằng ngày.
+
+
 Tài liệu do đội vận hành ShopAIPro công bố.
