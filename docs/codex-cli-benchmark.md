@@ -41,6 +41,8 @@ Test API latency and end-to-end coding time separately. For a short streaming re
 
 A ShopAIPro smoke test on December 6, 2026 passed 90 of 90 short requests across 18 model IDs and five reasoning levels. Median completion time was 2.52 seconds and P90 was 4.82 seconds. These numbers pool different configurations and measure the complete response. They do not measure time to first content or predict how long a repository task takes.
 
+![Codex API median and P90 completion time for each reasoning setting](assets/codex-api-response-times.png)
+
 | Reasoning setting | Passed | Median completion | P90 completion |
 | --- | ---: | ---: | ---: |
 | low | 18/18 | 2.53 s | 4.46 s |
